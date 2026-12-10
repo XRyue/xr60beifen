@@ -1,4 +1,4 @@
-if SHIELD_XRYUE60_LEFT
+if SHIELD_XRYUE60_RIGHT
 
 config ZMK_KEYBOARD_NAME
     default "xryue60"
