@@ -8,11 +8,6 @@ config ZMK_SPLIT_ROLE_CENTRAL
 
 endif
 
-if SHIELD_XRYUE60_LEFT
-# 左手去掉 CENTRAL，默认就是 Peripheral
-config ZMK_KEYBOARD_NAME
-    default "xr60_left"
-endif
 
 if SHIELD_XRYUE60_LEFT || SHIELD_XRYUE60_RIGHT
 
