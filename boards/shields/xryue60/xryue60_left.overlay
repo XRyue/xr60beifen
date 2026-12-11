@@ -31,7 +31,7 @@ adc_battery: adc_battery {
     output-ohms = <2000000>;         // 对应你的 R11 (2MΩ)
     full-ohms = <2820000>;           // 对应你的 R10 + R11 (820kΩ + 2MΩ)
 };
-
+/*
   left_encoder: encoder_left {
         compatible = "alps,ec11";
         a-gpios = <&gpio0 3 (GPIO_PULL_UP | GPIO_ACTIVE_LOW)>;
@@ -46,7 +46,7 @@ sensors: sensors {
         triggers-per-rotation = <20>;
     };
 
-
+ */
 leds {
         compatible = "gpio-leds";
 /*
